@@ -1,0 +1,19 @@
+﻿# IntelliJ
+.idea/
+*.iml
+
+# Build outputs
+out/
+build/
+target/
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# OS
+.DS_Store
+Thumbs.db
